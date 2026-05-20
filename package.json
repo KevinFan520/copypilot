@@ -1,0 +1,13 @@
+{
+  "name": "copypilot",
+  "version": "1.0.0",
+  "description": "对复制内容提供智能操作建议的小工具",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
